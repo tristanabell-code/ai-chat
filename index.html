@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Chat Interface</title>
+  </head>
+  <body>
+    <div id="app">
+      <div class="chat-container">
+        <h1>AI Chat Assistant</h1>
+        
+        <div id="chat-display" class="chat-display">
+          <div class="welcome-message">
+            👋 Welcome! Ask me anything to get started.
+          </div>
+        </div>
+
+        <div class="prompt-section">
+  <p class="prompt-label">💡 Suggested Question Template:</p>
+<p class="prompt-template" id="prompt-template">Explain how I can overcome [fear] in my sport of [sport]</p>
+  <button id="use-template" class="template-button">Use This Template</button>
+</div>
+
+<div class="input-container">
+  <textarea 
+    id="user-input" 
+    placeholder="Type your question here..."
+    rows="3"
+  ></textarea>
+  <button id="send-button">Send</button>
+</div>
+
+
+        <div id="loading" class="loading" style="display: none;">
+          🤔 Thinking...
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
+
